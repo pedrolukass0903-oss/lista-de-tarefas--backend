@@ -7,8 +7,8 @@ app.use(cors());
 app.use(express.json());
 
 // Substitua pelos seus valores do Supabase
-const supabaseUrl = process.env.SUPABASE_URL || 'COLE_A_PROJECT_URL_AQUI';
-const supabaseKey = process.env.SUPABASE_KEY || 'COLE_A_ANON_KEY_AQUI';
+const supabaseUrl = process.env.SUPABASE_URL || 'https://mbhfsvjbxircglqtqfei.supabase.co';
+const supabaseKey = process.env.SUPABASE_KEY || 'sb_publishable_5L36e9rj0MjcJ7cdmNynPA_YZZHn7fA';
 const supabase = createClient(supabaseUrl, supabaseKey);
 
 app.get('/', (req, res) => {
